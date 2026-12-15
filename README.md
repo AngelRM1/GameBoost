@@ -6,6 +6,8 @@ Optimizador de red para juegos online en Windows. Mide tu ping en vivo, prueba s
 
 Creado por [NousLogic](https://nouslogic.xyz) — Angel Rodríguez Martínez.
 
+**Versión actual: v1.8.1** · Página del proyecto: https://utilidades.nouslogic.xyz/gameboost
+
 ## Descargar (Windows 10 / 11, 64 bits)
 
 Ve a la sección **[Releases](https://github.com/AngelRM1/GameBoost/releases)** y descarga la versión más reciente:
